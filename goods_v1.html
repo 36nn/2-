@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары</title>
+    <link rel="stylesheet" href="../style/styles.css">
+    <script src="../script.js"></script>
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <h1 class="header__title">Каталог товаров</h1>
+        </header>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a class="nav__link" href="../index.html">Главная</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="news.html">Новости</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="practices.html">Практики</a>
+                </li>
+                <li class="nav__item nav__item--active">
+                    <a class="nav__link" href="goods.html">Товары</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="contacts.html">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle">Темная тема</button>
+        <main class="main">
+            <section class="products">
+                <h2 class="products__title">Наши товары</h2>
+                <div class="products__grid">
+                    <article class="product-card">
+                        <img class="product-card__image" src="../images/laptop.png" alt="Ноутбук">
+                        <h3 class="product-card__title">Ноутбук для разработчика</h3>
+                        <p class="product-card__price">150,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                    <article class="product-card product-card--featured">
+                        <div class="product-card__badge">Хит продаж</div>
+                        <img class="product-card__image" src="../images/phone.png" alt="Смартфон">
+                        <h3 class="product-card__title">Смартфон с камерой 4K</h3>
+                        <p class="product-card__price">80,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                    <article class="product-card product-card--discounted">
+                        <div class="product-card__badge product-card__badge--discount">-20%</div>
+                        <img class="product-card__image" src="../images/headphones.png" alt="Наушники">
+                        <h3 class="product-card__title">Беспроводные наушники</h3>
+                        <p class="product-card__old-price">30,000 ₽</p>
+                        <p class="product-card__price">25,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                    <article class="product-card">
+                        <img class="product-card__image" src="../images/monitor.png" alt="Монитор">
+                        <h3 class="product-card__title">4K Монитор 27"</h3>
+                        <p class="product-card__price">45,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                    <article class="product-card product-card--new">
+                        <div class="product-card__badge product-card__badge--new">Новинка</div>
+                        <img class="product-card__image" src="../images/keyboard.png" alt="Клавиатура">
+                        <h3 class="product-card__title">Механическая клавиатура</h3>
+                        <p class="product-card__price">12,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                    <article class="product-card">
+                        <img class="product-card__image" src="../images/mouse.png" alt="Мышь">
+                        <h3 class="product-card__title">Игровая мышь</h3>
+                        <p class="product-card__price">8,000 ₽</p>
+                        <button class="product-card__button">Купить</button>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <p class="footer__text">© 2025 Все права защищены</p>
+        </footer>
+    </div>
+</body>
+</html>

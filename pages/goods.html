@@ -4,84 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Товары</title>
-    <link rel="stylesheet" href="../style/styles.css">
-    <script src="../script.js"></script>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 <body>
-    <div class="page">
-        <header class="header">
-            <h1 class="header__title">Каталог товаров</h1>
-        </header>
-        <nav class="nav">
-            <ul class="nav__list">
-                <li class="nav__item">
-                    <a class="nav__link" href="../index.html">Главная</a>
-                </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="news.html">Новости</a>
-                </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="practices.html">Практики</a>
-                </li>
-                <li class="nav__item nav__item--active">
-                    <a class="nav__link" href="goods.html">Товары</a>
-                </li>
-                <li class="nav__item">
-                    <a class="nav__link" href="contacts.html">Контакты</a>
-                </li>
-            </ul>
-        </nav>
-        <button class="theme-toggle" id="theme-toggle">Темная тема</button>
-        <main class="main">
-            <section class="products">
-                <h2 class="products__title">Наши товары</h2>
-                <div class="products__grid">
-                    <article class="product-card">
-                        <img class="product-card__image" src="../images/laptop.png" alt="Ноутбук">
-                        <h3 class="product-card__title">Ноутбук для разработчика</h3>
-                        <p class="product-card__price">150,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
-                    <article class="product-card product-card--featured">
-                        <div class="product-card__badge">Хит продаж</div>
-                        <img class="product-card__image" src="../images/phone.png" alt="Смартфон">
-                        <h3 class="product-card__title">Смартфон с камерой 4K</h3>
-                        <p class="product-card__price">80,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
-                    <article class="product-card product-card--discounted">
-                        <div class="product-card__badge product-card__badge--discount">-20%</div>
-                        <img class="product-card__image" src="../images/headphones.png" alt="Наушники">
-                        <h3 class="product-card__title">Беспроводные наушники</h3>
-                        <p class="product-card__old-price">30,000 ₽</p>
-                        <p class="product-card__price">25,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
-                    <article class="product-card">
-                        <img class="product-card__image" src="../images/monitor.png" alt="Монитор">
-                        <h3 class="product-card__title">4K Монитор 27"</h3>
-                        <p class="product-card__price">45,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
-                    <article class="product-card product-card--new">
-                        <div class="product-card__badge product-card__badge--new">Новинка</div>
-                        <img class="product-card__image" src="../images/keyboard.png" alt="Клавиатура">
-                        <h3 class="product-card__title">Механическая клавиатура</h3>
-                        <p class="product-card__price">12,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
-                    <article class="product-card">
-                        <img class="product-card__image" src="../images/mouse.png" alt="Мышь">
-                        <h3 class="product-card__title">Игровая мышь</h3>
-                        <p class="product-card__price">8,000 ₽</p>
-                        <button class="product-card__button">Купить</button>
-                    </article>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Каталог товаров</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">Новости</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="practices.html">Практики</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="goods.html">Товары</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <h1 class="mb-4">Наши товары</h1>
+
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="../images/laptop.png" class="card-img-top" alt="Ноутбук" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Ноутбук для разработчика</h5>
+                        <p class="card-text fw-bold fs-5 text-primary">150,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
                 </div>
-            </section>
-        </main>
-        <footer class="footer">
-            <p class="footer__text">© 2025 Все права защищены</p>
-        </footer>
+            </div>
+
+            <!-- Product Card 2 - Featured -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 border-warning">
+                    <div class="badge bg-warning text-dark position-absolute m-2">Хит продаж</div>
+                    <img src="../images/phone.png" class="card-img-top" alt="Смартфон" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Смартфон с камерой 4K</h5>
+                        <p class="card-text fw-bold fs-5 text-primary">80,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 - Discounted -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="badge bg-danger position-absolute m-2">-20%</div>
+                    <img src="../images/headphones.png" class="card-img-top" alt="Наушники" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Беспроводные наушники</h5>
+                        <p class="card-text text-decoration-line-through text-muted">30,000 ₽</p>
+                        <p class="card-text fw-bold fs-5 text-primary">25,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="../images/monitor.png" class="card-img-top" alt="Монитор" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">4K Монитор 27"</h5>
+                        <p class="card-text fw-bold fs-5 text-primary">45,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 5 - New -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="badge bg-success position-absolute m-2">Новинка</div>
+                    <img src="../images/keyboard.png" class="card-img-top" alt="Клавиатура" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Механическая клавиатура</h5>
+                        <p class="card-text fw-bold fs-5 text-primary">12,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="../images/mouse.png" class="card-img-top" alt="Мышь" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Игровая мышь</h5>
+                        <p class="card-text fw-bold fs-5 text-primary">8,000 ₽</p>
+                        <button class="btn btn-success w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white mt-5 py-3">
+        <div class="container text-center">
+            <p class="mb-0">© 2025 Все права защищены</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
