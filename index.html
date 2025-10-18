@@ -3,132 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Главная - Портфолио</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Портфолио студента-разработчика</title>
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-            <a class="navbar-brand" href="#">Моё портфолио</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Главная</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/news.html">Новости</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/goods.html">Товары</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/contacts.html">Контакты</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <header>
+        <h2>Иван</h2>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="pages/projects.html">Проекты</a>
+            <a href="pages/diary.html">Дневник</a>
+            <a href="pages/contacts.html">Контакты</a>
+        </nav>
+    </header>
 
-    <!-- Main Content -->
-    <div class="container mt-4">
-        <!-- Profile Section -->
-        <section class="row justify-content-center mb-5">
-            <div class="col-md-8">
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="images/берсерк.webp" alt="Фото" class="rounded-circle mb-3" style="width: 150px; height: 150px; object-fit: cover;">
-                        <h2 class="card-title">Иванов Иван Иванович</h2>
-                        <p class="card-text text-muted">ЭФБО-00-00</p>
-                    </div>
-                </div>
+    <main>
+        <section class="hero">
+            <div class="photo">
+                <img src="images/photo.jpg" alt="Фото студента" style="width: 150px; height: 150px;">
+            </div>
+            <div class="intro">
+                <h3>Привет! Я студент группы ЭФБО-17-24</h3>
+                <p>Увлекаюсь веб-разработкой</p>
+                <a href="assets/resume.pdf" download>Скачать резюме</a>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section class="mb-5">
-            <h2 class="mb-3">Обо мне</h2>
-            <div class="card">
-                <div class="card-body">
-                    <p class="card-text">
-                        Студент, увлекаюсь веб-разработкой. Изучаю HTML, CSS и JavaScript.
-                        Люблю создавать красивые и функциональные сайты.
-                    </p>
+        <section class="skills">
+            <h3>Мои навыки</h3>
+            <div>
+                <label>HTML/CSS</label>
+                <div class="progress-bar">
+                    <div style="width: 90%;"></div>
                 </div>
+                <span>90%</span>
+            </div>
+            <div>
+                <label>JavaScript</label>
+                <div class="progress-bar">
+                    <div style="width: 80%;"></div>
+                </div>
+                <span>80%</span>
+            </div>
+            <div>
+                <label>Bootstrap</label>
+                <div class="progress-bar">
+                    <div style="width: 85%;"></div>
+                </div>
+                <span>85%</span>
+            </div>
+            <div>
+                <label>React</label>
+                <div class="progress-bar">
+                    <div style="width: 60%;"></div>
+                </div>
+                <span>60%</span>
             </div>
         </section>
 
-        <!-- Skills Section -->
-        <section class="mb-5">
-            <h2 class="mb-3">Мои навыки</h2>
-            <div class="row">
-                <div class="col-md-4 mb-3">
-                    <div class="card bg-success text-white">
-                        <div class="card-body text-center">
-                            <i class="bi bi-code-slash fs-1 mb-2"></i>
-                            <h5 class="card-title">HTML</h5>
-                        </div>
-                    </div>
+        <section class="best-projects">
+            <h3>Лучшие проекты</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="Проект 1">
+                    <p>П1</p>
                 </div>
-                <div class="col-md-4 mb-3">
-                    <div class="card bg-info text-white">
-                        <div class="card-body text-center">
-                            <i class="bi bi-palette fs-1 mb-2"></i>
-                            <h5 class="card-title">CSS</h5>
-                        </div>
-                    </div>
+                <div class="project-card">
+                    <img src="images/project2.jpg" alt="Проект 2">
+                    <p>П2</p>
                 </div>
-                <div class="col-md-4 mb-3">
-                    <div class="card bg-warning text-white">
-                        <div class="card-body text-center">
-                            <i class="bi bi-filetype-js fs-1 mb-2"></i>
-                            <h5 class="card-title">JavaScript</h5>
-                        </div>
-                    </div>
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="Проект 3">
+                    <p>П3</p>
                 </div>
             </div>
         </section>
+    </main>
 
-        <!-- Projects Section -->
-        <section class="mb-5">
-            <h2 class="mb-3">Проекты</h2>
-            <div class="row">
-                <div class="col-md-6 mb-3">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h5 class="card-title">Личный сайт</h5>
-                            <p class="card-text">Сайт-портфолио на HTML и CSS</p>
-                            <a href="#" class="btn btn-primary">Посмотреть</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h5 class="card-title">Todo приложение</h5>
-                            <p class="card-text">Простое приложение для задач</p>
-                            <a href="#" class="btn btn-primary">Посмотреть</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white mt-5 py-3">
-        <div class="container text-center">
-            <p class="mb-0">&copy; 2024 Мой сайт</p>
-        </div>
+    <footer>
+        <p>&copy; 2025 Контакты</p>
     </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

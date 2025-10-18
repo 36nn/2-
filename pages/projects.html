@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои проекты</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <header>
+        <h2>Иван</h2>
+        <nav>
+            <a href="../index.html">Главная</a>
+            <a href="projects.html">Проекты</a>
+            <a href="diary.html">Дневник</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects">
+            <h3>Мои проекты</h3>
+            <div class="filters">
+                <button>Все</button>
+                <button>HTML</button>
+                <button>JS</button>
+                <button>React</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="../images/project1.jpg" alt="Личный сайт">
+                    <h4>Личный сайт</h4>
+                    <p>HTML, CSS</p>
+                </div>
+                <div class="project-card">
+                    <img src="../images/project2.jpg" alt="Todo-приложение">
+                    <h4>Todo-приложение</h4>
+                    <p>JavaScript</p>
+                </div>
+                <div class="project-card">
+                    <img src="../images/project3.jpg" alt="Интернет-магазин">
+                    <h4>Интернет-магазин</h4>
+                    <p>React</p>
+                </div>
+                <div class="project-card">
+                    <img src="../images/project4.jpg" alt="Портфолио">
+                    <h4>Портфолио</h4>
+                    <p>Bootstrap</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Контакты</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h4 id="modal-title"></h4>
+            <p id="modal-description"></p>
+            <img id="modal-image" src="" alt="">
+            <a id="modal-link" href="" target="_blank">Посмотреть проект</a>
+            <a id="modal-code" href="" target="_blank">Исходный код</a>
+        </div>
+    </div>
+</body>
+</html>

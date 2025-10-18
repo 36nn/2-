@@ -4,126 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакты</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-            <a class="navbar-brand" href="#">Контакты</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="../index.html">Главная</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="news.html">Новости</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="goods.html">Товары</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="contacts.html">Контакты</a>
-                    </li>
-                </ul>
+    <header>
+        <h2>Иван</h2>
+        <nav>
+            <a href="../index.html">Главная</a>
+            <a href="projects.html">Проекты</a>
+            <a href="diary.html">Дневник</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contacts">
+            <h3>Свяжитесь со мной</h3>
+            <form id="contact-form">
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" required rows="4"></textarea>
+
+                <button type="submit">Отправить сообщение</button>
+            </form>
+
+            <div class="contact-info">
+                <p>Контакты:</p>
+                <p>📧 student@edu.ru</p>
+                <p>📱 GitHub: username</p>
+                <p>📍 Город, Страна</p>
             </div>
-        </div>
-    </nav>
+        </section>
+    </main>
 
-    <!-- Main Content -->
-    <div class="container mt-4">
-        <h1 class="mb-4">Свяжитесь с нами</h1>
-
-        <div class="row">
-            <!-- Contact Information -->
-            <div class="col-md-6 mb-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            <i class="bi bi-geo-alt-fill text-primary me-2"></i>Адрес
-                        </h5>
-                        <p class="card-text">Москва, ул. Примерная, д. 123</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            <i class="bi bi-telephone-fill text-success me-2"></i>Телефон
-                        </h5>
-                        <p class="card-text">+7 (495) 123-45-67</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            <i class="bi bi-envelope-fill text-danger me-2"></i>Email
-                        </h5>
-                        <p class="card-text">info@example.com</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 mb-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            <i class="bi bi-clock-fill text-warning me-2"></i>График работы
-                        </h5>
-                        <p class="card-text">Пн-Пт 9:00-18:00</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Contact Form -->
-        <div class="row mt-5">
-            <div class="col-md-8 offset-md-2">
-                <div class="card">
-                    <div class="card-header">
-                        <h5 class="mb-0">Написать нам</h5>
-                    </div>
-                    <div class="card-body">
-                        <form>
-                            <div class="mb-3">
-                                <label for="name" class="form-label">Имя</label>
-                                <input type="text" class="form-control" id="name" placeholder="Ваше имя">
-                            </div>
-                            <div class="mb-3">
-                                <label for="email" class="form-label">Email</label>
-                                <input type="email" class="form-control" id="email" placeholder="ваш@email.com">
-                            </div>
-                            <div class="mb-3">
-                                <label for="message" class="form-label">Сообщение</label>
-                                <textarea class="form-control" id="message" rows="4" placeholder="Ваше сообщение"></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary">Отправить</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white mt-5 py-3">
-        <div class="container text-center">
-            <p class="mb-0">© 2025 Все права защищены</p>
-        </div>
+    <footer>
+        <p>&copy; 2025 Контакты</p>
     </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
